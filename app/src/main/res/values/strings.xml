@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dragon Keyboard</string>
+    <string name="ime_name">Dragon Keyboard</string>
+    <string name="mic_denied">Нет доступа к микрофону. Разрешите RECORD_AUDIO в настройках приложения.</string>
+</resources>
