@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Передний слой: геометрический неоновый дракон (в безопасной зоне 66x66) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Свечение контура головы -->
+    <path
+        android:pathData="M54,30L62,34L72,24L70,38L78,42L74,52L68,62L60,72L54,76L48,72L40,62L34,52L30,42L38,38L36,24L46,34Z"
+        android:strokeAlpha="0.30"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="24"
+                android:endX="78"
+                android:endY="76">
+                <item android:offset="0.0" android:color="#FFFF2A2A" />
+                <item android:offset="0.25" android:color="#FFFFC81E" />
+                <item android:offset="0.5" android:color="#FF22E46C" />
+                <item android:offset="0.75" android:color="#FF2F86FF" />
+                <item android:offset="1.0" android:color="#FFB45CFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Тело головы: тёмная заливка + неоновый контур -->
+    <path
+        android:fillColor="#FF0B0D12"
+        android:pathData="M54,30L62,34L72,24L70,38L78,42L74,52L68,62L60,72L54,76L48,72L40,62L34,52L30,42L38,38L36,24L46,34Z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="24"
+                android:endX="78"
+                android:endY="76">
+                <item android:offset="0.0" android:color="#FFFF2A2A" />
+                <item android:offset="0.25" android:color="#FFFFC81E" />
+                <item android:offset="0.5" android:color="#FF22E46C" />
+                <item android:offset="0.75" android:color="#FF2F86FF" />
+                <item android:offset="1.0" android:color="#FFB45CFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Металлические пластины лба -->
+    <path
+        android:fillAlpha="0.18"
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30L62,34L58,44L54,40L50,44L46,34Z" />
+
+    <!-- Камень на лбу -->
+    <path
+        android:pathData="M54,33L57,37L54,41L51,37Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="51"
+                android:startY="33"
+                android:endX="57"
+                android:endY="41">
+                <item android:offset="0.0" android:color="#FFFFC81E" />
+                <item android:offset="1.0" android:color="#FFFF2A2A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Правый глаз -->
+    <path
+        android:pathData="M58,47L71,44L66,54Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="58"
+                android:startY="44"
+                android:endX="71"
+                android:endY="54">
+                <item android:offset="0.0" android:color="#FF22E46C" />
+                <item android:offset="1.0" android:color="#FF2F86FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Левый глаз -->
+    <path
+        android:pathData="M50,47L37,44L42,54Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="37"
+                android:startY="44"
+                android:endX="50"
+                android:endY="54">
+                <item android:offset="0.0" android:color="#FF2F86FF" />
+                <item android:offset="1.0" android:color="#FF22E46C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Центральный гребень морды -->
+    <path
+        android:pathData="M54,50L54,68"
+        android:strokeColor="#FFB45CFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Ноздри -->
+    <path
+        android:pathData="M49,62L52,65M59,62L56,65"
+        android:strokeColor="#FFFF2A2A"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6" />
+
+    <!-- Боковые линии скул -->
+    <path
+        android:pathData="M40,52L47,58M68,52L61,58"
+        android:strokeAlpha="0.8"
+        android:strokeColor="#FFFFC81E"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+</vector>
